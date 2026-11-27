@@ -1,0 +1,6 @@
+{
+  "name": "CampaignIQ – Ad Campaign Effectiveness Analyzer",
+  "description": "Statistical experimentation and causal inference analytics platform for evaluating advertising campaign impact across treatment and control stores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
